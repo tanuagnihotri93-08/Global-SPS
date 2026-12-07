@@ -1,0 +1,985 @@
+/* Global SPS CMS module polish */
+.cms-admin-body .cms-dashboard-intro,
+.cms-admin-body .cms-editor-heading {
+    align-items: center;
+}
+
+.cms-admin-body .cms-dashboard-intro > * ,
+.cms-admin-body .cms-editor-heading > * {
+    position: relative;
+    z-index: 2;
+}
+
+.cms-admin-body .cms-dashboard-intro {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.cms-admin-body .cms-editor-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Shared module surfaces */
+.cms-admin-body .cms-product-manager {
+    margin-top: 18px;
+    overflow: hidden;
+}
+
+.cms-admin-body .cms-product-filter,
+.cms-admin-body .cms-module-filter {
+    display: grid;
+    grid-template-columns: minmax(240px, 1fr) 220px auto;
+    align-items: end;
+    gap: 12px;
+    margin: 16px;
+}
+
+.cms-admin-body .cms-module-filter {
+    grid-template-columns: minmax(220px, 1fr) minmax(150px, 190px) minmax(150px, 190px) auto;
+}
+
+.cms-admin-body .cms-category-filter {
+    display: grid;
+    gap: 5px;
+}
+
+.cms-admin-body .cms-category-filter > span {
+    color: #718398;
+    font-size: 9px;
+    font-weight: 850;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+.cms-admin-body .cms-product-search,
+.cms-admin-body .cms-category-filter select {
+    min-height: 44px;
+    border-radius: 9px;
+}
+
+.cms-admin-body .cms-product-search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #dfe8ef;
+    background: #fff;
+    padding: 0 12px;
+}
+
+.cms-admin-body .cms-product-search i {
+    color: #8da0b1;
+}
+
+.cms-admin-body .cms-product-search input {
+    width: 100%;
+    border: 0;
+    outline: 0;
+    background: transparent;
+}
+
+.cms-admin-body .cms-product-list-heading {
+    min-height: 78px;
+    border-top: 1px solid #edf2f5;
+    border-bottom: 1px solid #edf2f5;
+    padding: 14px 18px;
+}
+
+.cms-admin-body .cms-product-list-heading h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #092f56;
+}
+
+.cms-admin-body .cms-product-list-heading h3 span {
+    display: inline-grid;
+    min-width: 28px;
+    height: 28px;
+    place-items: center;
+    border-radius: 999px;
+    background: #eef5fa;
+    color: #1761a7;
+    font-size: 11px;
+}
+
+.cms-admin-body .cms-product-list-heading p,
+.cms-admin-body .cms-table-secondary {
+    color: #8494a2;
+}
+
+.cms-admin-body .cms-category-chips {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    overflow-x: auto;
+    padding: 0 16px 14px;
+}
+
+.cms-admin-body .cms-category-chips > span {
+    color: #718398;
+    font-size: 10px;
+    font-weight: 850;
+    text-transform: uppercase;
+}
+
+.cms-admin-body .cms-category-chips a {
+    flex: 0 0 auto;
+    border: 1px solid #e3ebf1;
+    border-radius: 999px;
+    padding: 7px 11px;
+    background: #fff;
+    color: #61758a;
+    font-size: 11px;
+    font-weight: 750;
+}
+
+.cms-admin-body .cms-category-chips a.is-selected {
+    border-color: #092f56;
+    background: #092f56;
+    color: #fff;
+}
+
+/* Product tabs */
+.cms-admin-body .cms-product-tabs {
+    display: flex;
+    gap: 4px;
+    margin-top: 18px;
+    padding: 6px;
+}
+
+.cms-admin-body .cms-product-tabs a {
+    display: inline-flex;
+    min-height: 40px;
+    align-items: center;
+    gap: 7px;
+    padding: 0 12px;
+    color: #61758a;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.cms-admin-body .cms-product-tabs a span {
+    display: inline-grid;
+    min-width: 22px;
+    height: 22px;
+    place-items: center;
+    border-radius: 999px;
+    background: #eef3f6;
+    font-size: 9px;
+}
+
+.cms-admin-body .cms-product-tabs a.is-active span {
+    background: rgba(255, 255, 255, .14);
+}
+
+/* Tables */
+.cms-admin-body .cms-product-table,
+.cms-admin-body .cms-module-table {
+    font-size: 12px;
+}
+
+.cms-admin-body .cms-table th {
+    height: 48px;
+    border-bottom: 1px solid #edf2f5;
+}
+
+.cms-admin-body .cms-table td {
+    height: 68px;
+    border-top: 0;
+    color: #61758a;
+}
+
+.cms-admin-body .cms-table td strong {
+    color: #092f56;
+}
+
+.cms-admin-body .cms-product-cell {
+    display: flex;
+    min-width: 240px;
+    align-items: center;
+    gap: 10px;
+}
+
+.cms-admin-body .cms-product-cell img,
+.cms-admin-body .cms-product-placeholder {
+    width: 46px;
+    height: 46px;
+    flex: 0 0 auto;
+    border: 1px solid #e1e9ef;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.cms-admin-body .cms-product-placeholder {
+    display: grid;
+    place-items: center;
+    background: #eef5fa;
+    color: #1761a7;
+    font-weight: 850;
+}
+
+.cms-admin-body .cms-product-cell > span:last-child {
+    display: grid;
+    min-width: 0;
+    gap: 3px;
+}
+
+.cms-admin-body .cms-product-cell small {
+    max-width: 260px;
+    overflow: hidden;
+    color: #8494a2;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.cms-admin-body .cms-category-label {
+    display: inline-flex;
+    border: 1px solid #e2eaf0;
+    border-radius: 999px;
+    padding: 5px 9px;
+    background: #f8fafc;
+    color: #61758a;
+    font-size: 10px;
+    font-weight: 750;
+}
+
+.cms-admin-body .cms-status {
+    display: inline-flex;
+    min-height: 26px;
+    align-items: center;
+    border: 1px solid transparent;
+    padding: 4px 9px;
+    font-size: 10px;
+    font-weight: 850;
+}
+
+.cms-admin-body .cms-status--in_progress {
+    border-color: #c9d9e5;
+    background: #edf5fb;
+    color: #1761a7;
+}
+
+.cms-admin-body .cms-status--completed,
+.cms-admin-body .cms-status--active,
+.cms-admin-body .cms-status--published {
+    border-color: #d3e9c2;
+    background: #edf7e7;
+    color: #477b23;
+}
+
+.cms-admin-body .cms-status--rejected,
+.cms-admin-body .cms-status--inactive,
+.cms-admin-body .cms-status--draft {
+    border-color: #dde5ea;
+    background: #f1f4f6;
+    color: #61758a;
+}
+
+.cms-admin-body .cms-status--new {
+    border-color: #c8ddef;
+    background: #edf5fb;
+    color: #1761a7;
+}
+
+.cms-admin-body .cms-row-actions,
+.cms-admin-body .cms-module-actions {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+.cms-admin-body .cms-row-actions a,
+.cms-admin-body .cms-row-actions form,
+.cms-admin-body .cms-publish-toggle,
+.cms-admin-body .cms-delete-action,
+.cms-admin-body .cms-module-actions .cms-button {
+    min-height: 34px;
+}
+
+.cms-admin-body .cms-row-actions a,
+.cms-admin-body .cms-publish-toggle,
+.cms-admin-body .cms-delete-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border: 1px solid #dee8ef;
+    background: #fff;
+    color: #61758a;
+    font-size: 11px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.cms-admin-body .cms-row-actions a,
+.cms-admin-body .cms-publish-toggle {
+    padding: 0 9px;
+}
+
+.cms-admin-body .cms-publish-toggle.is-published {
+    border-color: #d3e9c2;
+    background: #edf7e7;
+    color: #477b23;
+}
+
+.cms-admin-body .cms-delete-action {
+    border: 0;
+    background: transparent;
+    color: #a74e4e;
+}
+
+.cms-admin-body .cms-row-actions a:hover,
+.cms-admin-body .cms-publish-toggle:hover {
+    border-color: #c4d8e6;
+    background: #eef5fa;
+    color: #1761a7;
+}
+
+.cms-admin-body .cms-delete-action:hover {
+    background: #fff1f1;
+}
+
+/* Forms and detail screens */
+.cms-admin-body .cms-editor-heading {
+    margin-bottom: 18px;
+}
+
+.cms-admin-body .cms-product-form,
+.cms-admin-body .cms-module-form,
+.cms-admin-body .cms-settings-form {
+    margin-top: 18px;
+}
+
+.cms-admin-body .cms-product-form label,
+.cms-admin-body .cms-module-form label,
+.cms-admin-body .cms-profile-form label {
+    display: grid;
+    gap: 7px;
+}
+
+.cms-admin-body .cms-product-form input,
+.cms-admin-body .cms-product-form textarea,
+.cms-admin-body .cms-product-form select,
+.cms-admin-body .cms-module-form input,
+.cms-admin-body .cms-module-form textarea,
+.cms-admin-body .cms-module-form select,
+.cms-admin-body .cms-profile-form input,
+.cms-admin-body .cms-profile-form textarea,
+.cms-admin-body .cms-profile-form select,
+.cms-admin-body .cms-settings-form input,
+.cms-admin-body .cms-settings-form textarea,
+.cms-admin-body .cms-settings-form select {
+    min-height: 46px;
+    width: 100%;
+    padding: 10px 12px;
+}
+
+.cms-admin-body .cms-product-form textarea,
+.cms-admin-body .cms-module-form textarea,
+.cms-admin-body .cms-profile-form textarea,
+.cms-admin-body .cms-settings-form textarea {
+    min-height: 92px;
+    resize: vertical;
+}
+
+.cms-admin-body .cms-help {
+    color: #8494a2;
+    font-size: 10px;
+}
+
+.cms-admin-body .cms-current-image {
+    width: fit-content;
+    border: 1px solid #e1e9ef;
+    border-radius: 12px;
+    padding: 8px;
+    background: #f8fafc;
+}
+
+.cms-admin-body .cms-current-image img {
+    width: 112px;
+    height: 82px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.cms-admin-body .cms-settings-section {
+    margin-bottom: 16px;
+    overflow: hidden;
+}
+
+.cms-admin-body .cms-settings-heading {
+    padding: 18px 20px;
+    background: #fbfcfd;
+}
+
+.cms-admin-body .cms-settings-section .form-grid {
+    padding: 20px;
+}
+
+.cms-admin-body .cms-settings-heading h3,
+.cms-admin-body .cms-command-panel-head h3 {
+    color: #092f56;
+}
+
+.cms-admin-body .cms-settings-heading p,
+.cms-admin-body .cms-command-panel-head p {
+    color: #8494a2;
+}
+
+.cms-admin-body .cms-profile-grid {
+    grid-template-columns: minmax(240px, .75fr) minmax(320px, 1.25fr);
+    gap: 16px;
+}
+
+.cms-admin-body .cms-profile-card,
+.cms-admin-body .cms-user-detail-card {
+    overflow: hidden;
+}
+
+.cms-admin-body .cms-profile-overview,
+.cms-admin-body .cms-user-detail-head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.cms-admin-body .cms-profile-overview {
+    border-bottom: 1px solid #edf2f5;
+    padding: 20px;
+}
+
+.cms-admin-body .cms-user-avatar-large {
+    width: 52px;
+    height: 52px;
+    font-size: 18px;
+}
+
+.cms-admin-body .cms-detail-list {
+    margin: 0;
+}
+
+.cms-admin-body .cms-detail-list div {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    border-bottom: 1px solid #edf2f5;
+    padding: 12px 20px;
+}
+
+.cms-admin-body .cms-detail-list div:last-child {
+    border-bottom: 0;
+}
+
+.cms-admin-body .cms-detail-list dt {
+    color: #8494a2;
+    font-size: 10px;
+    font-weight: 850;
+    text-transform: uppercase;
+}
+
+.cms-admin-body .cms-detail-list dd {
+    margin: 0;
+    color: #092f56;
+    font-size: 12px;
+    font-weight: 750;
+}
+
+.cms-admin-body .cms-password-card {
+    grid-column: 2;
+}
+
+.cms-admin-body .cms-detail-grid {
+    grid-template-columns: minmax(260px, .85fr) minmax(280px, .75fr) minmax(260px, 1fr);
+}
+
+.cms-admin-body .cms-detail-message p {
+    min-height: 100px;
+    padding: 20px;
+    color: #61758a;
+    line-height: 1.7;
+}
+
+.cms-admin-body .cms-empty {
+    min-height: 260px;
+}
+
+.cms-admin-body .cms-pagination {
+    min-height: 60px;
+    align-items: center;
+    padding: 10px 16px;
+}
+
+.cms-admin-body .cms-error-summary {
+    border: 1px solid #efcaca;
+    border-radius: 10px;
+    background: #fff5f5;
+    color: #9f4545;
+}
+
+@media (max-width: 1180px) {
+    .cms-admin-body .cms-module-filter {
+        grid-template-columns: minmax(220px, 1fr) 180px auto;
+    }
+
+    .cms-admin-body .cms-module-filter .cms-category-filter:last-of-type {
+        display: none;
+    }
+
+    .cms-admin-body .cms-detail-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .cms-admin-body .cms-detail-message {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 980px) {
+    .cms-admin-body .cms-profile-grid,
+    .cms-admin-body .cms-detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cms-admin-body .cms-password-card,
+    .cms-admin-body .cms-detail-message {
+        grid-column: auto;
+    }
+
+    .cms-admin-body .cms-module-filter,
+    .cms-admin-body .cms-product-filter {
+        grid-template-columns: 1fr 180px auto;
+    }
+}
+
+@media (max-width: 680px) {
+    .cms-admin-body .cms-dashboard-intro,
+    .cms-admin-body .cms-editor-heading {
+        display: grid;
+    }
+
+    .cms-admin-body .cms-module-filter,
+    .cms-admin-body .cms-product-filter {
+        grid-template-columns: 1fr;
+    }
+
+    .cms-admin-body .cms-module-filter .cms-category-filter:last-of-type {
+        display: grid;
+    }
+
+    .cms-admin-body .cms-product-list-heading {
+        align-items: flex-start;
+    }
+
+    .cms-admin-body .cms-list-sort {
+        display: none;
+    }
+
+    .cms-admin-body .cms-table th:nth-child(2),
+    .cms-admin-body .cms-table td:nth-child(2),
+    .cms-admin-body .cms-table th:nth-child(4),
+    .cms-admin-body .cms-table td:nth-child(4) {
+        display: none;
+    }
+
+    .cms-admin-body .cms-detail-list div {
+        grid-template-columns: 110px 1fr;
+    }
+
+    .cms-admin-body .cms-current-image img {
+        width: 96px;
+        height: 72px;
+    }
+}
+
+/* Server-driven tables: search, ordering and paging stay complete across records. */
+.cms-admin-body .cms-datatable-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 12px;
+    padding: 14px;
+}
+
+.cms-admin-body .cms-datatable-controls .cms-product-search {
+    flex: 1 1 250px;
+    min-width: 210px;
+}
+
+.cms-admin-body .cms-datatable-controls .cms-category-filter {
+    flex: 0 1 170px;
+    min-width: 140px;
+}
+
+.cms-admin-body .cms-datatable-controls .cms-datatable-page-size {
+    flex: 0 0 132px;
+    min-width: 118px;
+}
+
+.cms-admin-body .cms-datatable-controls .cms-button,
+.cms-admin-body .cms-datatable-controls .cms-filter-reset {
+    flex: 0 0 auto;
+}
+
+.cms-admin-body .cms-datatable-summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.cms-admin-body .cms-datatable-records {
+    margin: 0;
+    color: #718398;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.cms-admin-body .cms-datatable-wrap {
+    position: relative;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-color: #b8cad8 #f3f7fa;
+    scrollbar-width: thin;
+}
+
+.cms-admin-body .cms-datatable {
+    min-width: 760px;
+}
+
+.cms-admin-body .cms-datatable th {
+    white-space: nowrap;
+}
+
+.cms-admin-body .cms-datatable-sort {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: inherit;
+    text-decoration: none;
+    transition: color .18s ease;
+}
+
+.cms-admin-body .cms-datatable-sort:hover,
+.cms-admin-body .cms-datatable-sort:focus-visible {
+    color: #1761a7;
+}
+
+.cms-admin-body .cms-datatable-sort i {
+    color: #a4b2be;
+    font-size: 11px;
+}
+
+.cms-admin-body .cms-datatable-sort:focus-visible,
+.cms-admin-body .cms-datatable-action:focus-visible {
+    outline: 3px solid rgba(23, 97, 167, .3);
+    outline-offset: 2px;
+}
+
+.cms-admin-body .cms-datatable-actions,
+.cms-admin-body .cms-row-actions {
+    justify-content: flex-start;
+    gap: 6px;
+}
+
+.cms-admin-body .cms-datatable-actions form,
+.cms-admin-body .cms-row-actions form {
+    display: inline-flex;
+    margin: 0;
+}
+
+.cms-admin-body .cms-datatable-action {
+    display: inline-grid;
+    width: 34px;
+    min-width: 34px;
+    height: 34px;
+    min-height: 34px;
+    place-items: center;
+    border: 1px solid #e1e9ef;
+    border-radius: 9px;
+    background: #fff;
+    color: #61758a;
+    cursor: pointer;
+    font-size: 13px;
+    line-height: 1;
+    text-decoration: none;
+    transition: color .18s ease, background-color .18s ease, border-color .18s ease, transform .18s ease;
+}
+
+.cms-admin-body .cms-datatable-action:hover {
+    transform: translateY(-1px);
+}
+
+.cms-admin-body .cms-datatable-action--view {
+    border-color: #d7e8f4;
+    background: #f0f7fc;
+    color: #1761a7;
+}
+
+.cms-admin-body .cms-datatable-action--edit {
+    border-color: #d7e8f4;
+    background: #edf5fb;
+    color: #1761a7;
+}
+
+.cms-admin-body .cms-datatable-action--publish,
+.cms-admin-body .cms-datatable-action--restore {
+    border-color: #d7eac8;
+    background: #f0f8e9;
+    color: #477b23;
+}
+
+.cms-admin-body .cms-datatable-action--delete {
+    border-color: #f0dada;
+    background: #fff5f5;
+    color: #a74e4e;
+}
+
+.cms-admin-body .cms-datatable-action--view:hover,
+.cms-admin-body .cms-datatable-action--edit:hover {
+    border-color: #b9d5e8;
+    background: #e3f0f8;
+}
+
+.cms-admin-body .cms-datatable-action--publish:hover,
+.cms-admin-body .cms-datatable-action--restore:hover {
+    border-color: #c1dda9;
+    background: #e6f3db;
+}
+
+.cms-admin-body .cms-datatable-action--delete:hover {
+    border-color: #e8c1c1;
+    background: #fdeaea;
+}
+
+.cms-admin-body .cms-datatable-loading {
+    position: absolute;
+    z-index: 3;
+    inset: 0;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 10px;
+    padding-top: 20px;
+    background: rgba(248, 251, 253, .86);
+    color: #1761a7;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.cms-admin-body .cms-datatable-loading[hidden] {
+    display: none;
+}
+
+.cms-admin-body .cms-datatable-spinner {
+    width: 16px;
+    height: 16px;
+    border: 2px solid #cfe0ec;
+    border-top-color: #1761a7;
+    border-radius: 50%;
+    animation: cms-datatable-spin .7s linear infinite;
+}
+
+.cms-admin-body .cms-datatable-pagination {
+    justify-content: center;
+}
+
+@keyframes cms-datatable-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 680px) {
+    .cms-admin-body .cms-datatable-controls .cms-product-search {
+        flex-basis: 100%;
+    }
+
+    .cms-admin-body .cms-datatable-controls .cms-category-filter {
+        flex: 1 1 140px;
+    }
+
+    .cms-admin-body .cms-datatable-controls .cms-datatable-page-size {
+        flex: 1 1 118px;
+    }
+
+    .cms-admin-body .cms-datatable-summary {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .cms-admin-body .cms-datatable {
+        min-width: 720px;
+    }
+
+    .cms-admin-body .cms-datatable th:nth-child(2),
+    .cms-admin-body .cms-datatable td:nth-child(2),
+    .cms-admin-body .cms-datatable th:nth-child(4),
+    .cms-admin-body .cms-datatable td:nth-child(4) {
+        display: table-cell;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cms-admin-body .cms-datatable-action,
+    .cms-admin-body .cms-datatable-sort,
+    .cms-admin-body .cms-datatable-spinner {
+        animation: none;
+        transition: none;
+    }
+}
+
+/* Improve CMS table readability and keep filter controls evenly spaced. */
+.cms-admin-body .cms-datatable-controls {
+    display: grid;
+    grid-template-columns: minmax(240px, 1fr) repeat(3, minmax(125px, 155px)) auto;
+    align-items: end;
+    gap: 14px;
+    padding: 18px;
+}
+
+.cms-admin-body .cms-product-filter.cms-datatable-controls {
+    grid-template-columns: minmax(260px, 1fr) minmax(160px, 190px) minmax(135px, 155px) auto auto;
+}
+
+.cms-admin-body .cms-datatable-controls .cms-product-search {
+    min-width: 0;
+}
+
+.cms-admin-body .cms-datatable-controls .cms-category-filter,
+.cms-admin-body .cms-datatable-controls .cms-category-filter:last-of-type {
+    display: grid !important;
+    min-width: 0;
+    gap: 7px;
+}
+
+.cms-admin-body .cms-datatable-controls .cms-category-filter > span {
+    color: #536a80;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .06em;
+}
+
+.cms-admin-body .cms-datatable-controls .cms-category-filter select {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: 0 30px 0 12px;
+    color: #344c63;
+    font-size: 12px;
+}
+
+.cms-admin-body .cms-datatable-controls .cms-datatable-page-size {
+    flex: initial;
+    min-width: 0;
+}
+
+.cms-admin-body .cms-datatable-controls .cms-datatable-page-size > span {
+    white-space: nowrap;
+}
+
+.cms-admin-body .cms-datatable-controls .cms-button {
+    min-height: 44px;
+    align-self: end;
+    padding: 0 16px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.cms-admin-body .cms-datatable-controls .cms-filter-reset {
+    align-self: center;
+    color: #536a80;
+    font-size: 11px;
+    font-weight: 750;
+}
+
+.cms-admin-body .cms-table th {
+    background: #f7f9fb;
+    color: #5b7084;
+    font-size: 10px;
+}
+
+.cms-admin-body .cms-table td {
+    color: #40566c;
+    font-size: 12px;
+}
+
+.cms-admin-body .cms-table .cms-table-secondary,
+.cms-admin-body .cms-product-cell small {
+    color: #687e92;
+    font-size: 11px;
+}
+
+.cms-admin-body .cms-table td time {
+    color: #4a6177;
+}
+
+.cms-admin-body .cms-datatable-sort i {
+    color: #7d91a4;
+}
+
+.cms-admin-body .cms-row-actions {
+    display: flex;
+    width: auto;
+    grid-template-columns: none;
+    justify-content: flex-start;
+    gap: 7px;
+    margin: 0;
+    border: 0;
+    padding: 0;
+    background: transparent;
+}
+
+.cms-admin-body .cms-row-actions > a,
+.cms-admin-body .cms-row-actions > form {
+    width: auto;
+    min-width: 0;
+}
+
+.cms-admin-body .cms-row-actions .cms-datatable-action {
+    width: 36px;
+    min-width: 36px;
+    max-width: 36px;
+    min-height: 36px;
+    padding: 0;
+    font-size: 14px;
+}
+
+.cms-admin-body .cms-product-table.cms-datatable :is(th, td):last-child {
+    width: 160px;
+    min-width: 160px;
+}
+
+@media (max-width: 1180px) {
+    .cms-admin-body .cms-datatable-controls,
+    .cms-admin-body .cms-product-filter.cms-datatable-controls {
+        grid-template-columns: minmax(220px, 1fr) repeat(2, minmax(135px, 170px)) auto;
+    }
+
+    .cms-admin-body .cms-product-filter.cms-datatable-controls {
+        grid-template-columns: minmax(220px, 1fr) minmax(150px, 180px) minmax(130px, 150px) auto;
+    }
+}
+
+@media (max-width: 680px) {
+    .cms-admin-body .cms-datatable-controls,
+    .cms-admin-body .cms-product-filter.cms-datatable-controls {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+        padding: 14px;
+    }
+
+    .cms-admin-body .cms-product-table.cms-datatable :is(th, td):last-child {
+        width: 160px;
+        min-width: 160px;
+    }
+
+    .cms-admin-body .cms-datatable-controls .cms-product-search,
+    .cms-admin-body .cms-datatable-controls .cms-category-filter,
+    .cms-admin-body .cms-datatable-controls .cms-button,
+    .cms-admin-body .cms-datatable-controls .cms-filter-reset {
+        width: 100%;
+    }
+}
